@@ -16,6 +16,10 @@ Die Mengen sind aggregierte Momentaufnahmen. Keine realen Dokumente, Kontobeträ
 
 **Keine globale Trefferquote:** Die Finanzfälle dürfen weder einfach zu einer allgemeinen Stichprobe addiert noch auf andere Themenbereiche übertragen werden. Eine Aussage „das System antwortet zu über 90 % richtig“ ist mit diesen Daten nicht nachgewiesen. Freie, mehrdeutige, mehrdokumentige und andere Fragen bleiben separat zu prüfen.
 
+## Eng begrenzter externer Beratungsweg
+
+Ein tatsächlicher, anonymisierter Referenzfall wurde über den streng begrenzten kostenlosen Cloudflare-Workers-AI-Beratungsweg in 1,7 Sekunden korrekt bearbeitet und unabhängig lokal bestätigt. Der Weg ist als letzter Ausweg nur bei gescheiterter lokaler Kette und nicht verfügbarer bezahlter KI aktiv; höchstens fünf Aufrufe pro Tag, ausschließlich anonyme kategoriale Merkmale, keine Rohdokumente. Nach Ablauf des nachgewiesenen kostenlosen Zugangs bleibt er gesperrt. **Ein einziger Referenzfall belegt weder eine allgemeine Genauigkeit noch typische Latenz, Verfügbarkeit oder dauerhafte Kostenlosigkeit.** Die öffentlichen Demos bleiben rein synthetisch und verwenden diesen Dienst nicht.
+
 ## Empfohlene unabhängige Prüfung
 
 1. **Quellen finden:** Vorab bekannte richtige Originalquellen in einer unabhängigen Auswahl festlegen. Retrieval getrennt bewerten (etwa ob die Quelle unter den ersten fünf bzw. zwanzig Treffern ist).

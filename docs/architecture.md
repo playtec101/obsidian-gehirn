@@ -29,6 +29,10 @@ Das Original bleibt die maßgebliche Quelle. OCR ist ein Hilfsmittel und kann fa
 - Bei fehlenden, widersprüchlichen oder mehrdeutigen Angaben gibt es keinen scheinbar exakten Wert. Eine Fundstellenliste oder eine Rückfrage ist besser als eine erfundene Antwort.
 - Ein lokales Sprachmodell kann bei Formulierung, freien Fragen und komplexeren Fällen helfen, ersetzt aber nicht die Prüfung von Quellen und Zahlen. Externe KI ist nicht vorausgesetzt für die eindeutigen lokalen Abfragen. Ein MCP-Zugang kann freigegebene Suchergebnisse für Assistenten vermitteln; die lokale, belegte Abfrage bleibt vom jeweiligen KI-Anbieter getrennt.
 
+### Eng begrenzte kostenlose Beratung als letzter Ausweg
+
+Primär bleiben belegt-regelbasierte Abfragen und lokale Modelle maßgeblich. Wenn diese Kette keine Lösung liefert **und** eine bezahlte KI nicht verfügbar ist, kann als letzte Option ein kostenloses externes Cloudflare-Workers-AI-Modell eine reine Beratung abgeben. Nur anonyme kategoriale Merkmale werden übermittelt, keine Originaldokumente, OCR-Texte, Notizinhalte, personenbezogenen Details oder konkreten Belegwerte. Ein unabhängiger lokaler Prüfer muss den Vorschlag an der Originalquelle bestätigen; die externe Antwort ist niemals selbst die Evidenz. Es gibt höchstens fünf solche Aufrufe täglich. Wenn der überprüfte kostenlose Zugang ausläuft oder die Bedingungen nicht sicher erfüllt sind, bleibt der Weg deaktiviert und der Fall offen. Das ist keine allgemeine Ersatz-KI und keine Zusage dauerhaft kostenloser oder zuverlässiger Verfügbarkeit.
+
 ### Neutrales Datenmodell zur Erklärung (nicht die private Produktionsschematik)
 
 | Konzept | Fiktives Beispiel | Zweck |
